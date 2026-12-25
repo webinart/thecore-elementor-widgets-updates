@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0-beta.138",
-  "package": "https://raw.githubusercontent.com/webinart/thecore-elementor-widgets-updates/da28b0baee6b65ea5e0a984e526ba5f9ff422592/packages/thecore-elementor-widgets-0.2.0-beta.138.zip",
+  "version": "0.2.0-beta.139",
+  "package": "https://raw.githubusercontent.com/webinart/thecore-elementor-widgets-updates/a62320be708b15fe63fd51f11c881295a02ca54e/packages/thecore-elementor-widgets-0.2.0-beta.139.zip",
   "details_url": "https://github.com/webinart/thecore-elementor-widgets-updates/tree/plugin-updates",
   "requires_php": "8.1",
   "requires_wp": "6.6"
